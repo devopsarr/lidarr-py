@@ -98,6 +98,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "AddAlbumOptions",
     "AddArtistOptions",
     "AlbumAddType",
@@ -324,6 +331,13 @@ from lidarr.exceptions import ApiValueError as ApiValueError
 from lidarr.exceptions import ApiKeyError as ApiKeyError
 from lidarr.exceptions import ApiAttributeError as ApiAttributeError
 from lidarr.exceptions import ApiException as ApiException
+from lidarr.exceptions import BadRequestException as BadRequestException
+from lidarr.exceptions import NotFoundException as NotFoundException
+from lidarr.exceptions import UnauthorizedException as UnauthorizedException
+from lidarr.exceptions import ForbiddenException as ForbiddenException
+from lidarr.exceptions import ServiceException as ServiceException
+from lidarr.exceptions import ConflictException as ConflictException
+from lidarr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from lidarr.models.add_album_options import AddAlbumOptions as AddAlbumOptions
